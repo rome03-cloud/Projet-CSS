@@ -1,0 +1,172 @@
+/* Point 4 : Police Roboto */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f6fa;
+    color: #2f3640;
+    line-height: 1.6;
+}
+
+/* Point 3 : Navigation EN LIGNE */
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    list-style: none;
+    background-color: #1f22b8;
+    padding: 20px 0;
+    margin: 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+    font-size: 14px;
+}
+
+.nav-links a:hover {
+    color: #3498db;
+}
+
+/* Point 6 : Design Créatif */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.profile-card {
+    display: flex;
+    align-items: center;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+    margin-bottom: 40px;
+}
+
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #db3434;
+    margin-right: 30px;
+    object-fit: cover;
+}
+
+.section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.section-title {
+    color: #ea2b2b;
+    border-bottom: 3px solid #3498db;
+    display: inline-block;
+    padding-bottom: 5px;
+    margin-bottom: 20px;
+}
+
+.skills-list {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    padding: 0;
+}
+
+.skills-list li {
+    background: #0891ed;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.btn-cv {
+    display: inline-block;
+    background-color: #e67e22;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Style pour encadrer la vidéo YouTube proprement */
+.video-container {
+    max-width: 700px;           /* Largeur maximum demandée */
+    margin: 30px auto;          /* Centre la vidéo sur la page */
+    border: 4px solid #3498db;  /* Bordure bleue pour le style */
+    border-radius: 12px;        /* Coins arrondis */
+    overflow: hidden;           /* Coupe les bords de la vidéo pour suivre l'arrondi */
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2); /* Ombre portée (Créativité) */
+    display: block;
+}
+
+/* On s'assure que l'iframe remplit bien son conteneur */
+.video-container iframe {
+    display: block;
+    border: none;
+}
+
+/* Style du bouton de contact */
+.contact-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.contact-button {
+    display: inline-block;
+    padding: 15px 30px;
+    background-color: #3498db;
+    color: white;
+    text-decoration: none;
+    border-radius: 50px; /* Bordures très arrondies pour le look "bouton" */
+    font-weight: bold;
+    text-transform: uppercase;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(52, 152, 219, 0.3);
+}
+
+.contact-button:hover {
+    background-color: #2980b9;
+    transform: translateY(-3px); /* Effet de soulèvement au survol */
+    box-shadow: 0 6px 20px rgba(52, 152, 219, 0.5);
+}
+
+/* Style du Pied de Page (Footer) */
+.portfolio-footer {
+    background-color: #342fc8;
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    margin-top: 60px;
+}
+
+.footer-content p {
+    margin: 5px 0;
+    font-size: 1rem;
+}
+
+.footer-content strong {
+    color: #1c1a1a;
+    letter-spacing: 1px;
+}
+
+.footer-sub {
+    font-size: 0.8rem;
+    opacity: 0.7;
+    font-style: italic;
+}
