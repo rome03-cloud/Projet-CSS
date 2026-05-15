@@ -234,6 +234,14 @@ button {
     color: var(--text);
 }
 
+.secondary-button:disabled,
+.secondary-button[aria-disabled="true"] {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
 .cta-button:hover,
 .secondary-button:hover {
     transform: translateY(-2px);

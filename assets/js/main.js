@@ -82,9 +82,17 @@ const Portfolio = (() => {
                 link.setAttribute('aria-current', 'page');
             } else {
                 link.classList.remove('active');
-                link.setAttribute('aria-current', 'false');
+                link.removeAttribute('aria-current');
             }
         });
+    };
+
+    // Basculer le menu de navigation mobile et mettre à jour l’état ARIA.
+    const toggleMenu = () => {
+        if (!cache.navWrapper || !cache.menuToggle) return;
+
+        const isOpen = cache.navWrapper.classList.toggle('is-open');
+        cache.menuToggle.setAttribute('aria-expanded', isOpen.toString());
     };
 
     const smoothScroll = (event) => {
@@ -94,14 +102,15 @@ const Portfolio = (() => {
 
         event.preventDefault();
         target.scrollIntoView({ behavior: 'smooth', block: 'start' });
-        history.pushState(null, '', anchor.hash);
-        cache.navWrapper.classList.remove('is-open');
+        history.replaceState(null, '', anchor.hash);
+        cache.navWrapper?.classList.remove('is-open');
+        cache.menuToggle?.setAttribute('aria-expanded', 'false');
     };
 
     const initNavigation = () => {
         cache.navLinks.forEach((link) => link.addEventListener('click', smoothScroll));
         cache.themeToggle?.addEventListener('click', toggleTheme);
-        cache.menuToggle?.addEventListener('click', () => cache.navWrapper.classList.toggle('is-open'));
+        cache.menuToggle?.addEventListener('click', toggleMenu);
     };
 
     const animateProgressBars = () => {
@@ -193,6 +202,7 @@ const Portfolio = (() => {
         window.setTimeout(() => { cache.formStatus.textContent = ''; }, 5000);
     };
 
+    // Crée le CTA WhatsApp flottant et ajoute un lien dans chaque footer.
     const initWhatsAppIntegration = () => {
         const whatsappButton = document.createElement('a');
         whatsappButton.href = WHATSAPP_URL;
@@ -233,6 +243,10 @@ const Portfolio = (() => {
         cache.formStatus = document.querySelector(selectors.formStatus);
         cache.menuToggle = document.querySelector(selectors.menuToggle);
         cache.navWrapper = document.querySelector(selectors.navWrapper);
+
+        if (cache.menuToggle) {
+            cache.menuToggle.setAttribute('aria-expanded', 'false');
+        }
     };
 
     const initEvents = () => {
