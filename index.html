@@ -3,85 +3,233 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio | BOE EKRA PACOME KOUAME</title>
-    <link rel="stylesheet" href="styles.css">
+    <title>BOE EKRA PACOME KOUAME | Portfolio</title>
+    <meta name="description" content="Portfolio professionnel de Pacome Kouame - développeur web full stack, UI/UX designer et expert front-end motivé par les solutions digitales premium.">
+    <link rel="stylesheet" href="assets/css/styles.css">
 </head>
-<body>
+<body class="page-shell">
+    <a class="sr-only" href="#main-content">Aller au contenu</a>
 
-    <header>
-        <nav>
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="brand">
+                <span class="brand-mark">PK</span>
+                <span class="brand-title">
+                    <strong>Pacome Kouame</strong>
+                    <span>Portfolio Premium</span>
+                </span>
+            </a>
+
+            <button id="menu-toggle" class="secondary-button" type="button" aria-label="Ouvrir le menu de navigation">Menu</button>
+
             <ul class="nav-links">
-                <li><a href="#accueil">Accueil</a></li>
-                <li><a href="#a-propos">À propos</a></li>
-                <li><a href="#competences">Compétences</a></li>
-                <li><a href="#travail">Travail</a></li>
-                <li><a href="#cv">CV</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="index.html" class="active">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="skills.html">Compétences</a></li>
+                <li><a href="projects.html">Projets</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="resume.html">CV</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
+
+            <div class="site-actions">
+                <a href="contact.html" class="cta-button">Travaillons ensemble</a>
+                <button id="theme-toggle" class="secondary-button" type="button" aria-label="Activer le mode sombre">🌙</button>
+            </div>
         </nav>
     </header>
 
-    <main class="container">
-        <section id="accueil" class="profile-card">
-            <img src="Images/Rome.jpeg" alt="Photo de Pacome Kouame" class="profile-img">
-            <div class="hero-text">
-                <h1 class="main-title">BOE EKRA PACOME KOUAME</h1>
-                <p class="subtitle">Étudiant en développement web @ Gomycode</p>
+    <main id="main-content">
+        <section class="hero">
+            <div class="hero-grid">
+                <div class="hero-content animated">
+                    <span class="hero-eyebrow">Portfolio Innovant</span>
+                    <h1 class="hero-title">Je conçois des expériences web premium et des interfaces fluides pour les marques ambitieuses.</h1>
+                    <p class="hero-copy">Je suis Pacome Kouame, développeur web spécialisé en front-end et UI/UX. Je transforme des idées en interfaces modernes, performantes et accessibles pour des startups, agences et projets personnels.</p>
+
+                    <div class="hero-pillars">
+                        <article>
+                            <h3>Design réfléchi</h3>
+                            <p>UI minimaliste, animations subtiles et hiérarchie visuelle claire.</p>
+                        </article>
+                        <article>
+                            <h3>Performance</h3>
+                            <p>Code optimisé, temps de chargement réduit et expérience mobile irréprochable.</p>
+                        </article>
+                        <article>
+                            <h3>Orchestration</h3>
+                            <p>Stratégies de navigation intelligente, CTA puissants et parcours utilisateur fluide.</p>
+                        </article>
+                    </div>
+
+                    <div class="section-actions">
+                        <a href="contact.html" class="cta-button">Demander un devis</a>
+                        <a href="about.html" class="secondary-button">En savoir plus</a>
+                    </div>
+                </div>
+
+                <div class="hero-visual animated">
+                    <div class="hero-card">
+                        <img src="Images/Rome.jpeg" alt="Portrait professionnel de Pacome Kouame" class="hero-avatar" loading="lazy">
+                        <h2>Pacome Kouame</h2>
+                        <p>Développeur web full stack & UI/UX designer, passionné par la technologie et la création d’expériences mémorables.</p>
+                        <p class="highlight-list">
+                            <span class="skill-pill">React</span>
+                            <span class="skill-pill">Next.js</span>
+                            <span class="skill-pill">Figma</span>
+                        </p>
+                    </div>
+                </div>
             </div>
         </section>
 
-      <section id="a-propos" class="section">
-    <h2 class="section-title">Ma Présentation</h2>
-    <p>Découvrez Gomycode #1 école de technologie en Afrique </p>
-    <p>Avec 40 campus dans 8 pays, nous sommes la première école tech sur le continent.</p>
-    
-    <div class="video-container">
-        <iframe 
-            width="100%" 
-            height="315" 
-            src="https://www.youtube.com/embed/xyxGmEqkD5M" 
-            title="YouTube video player" 
-            frameborder="0" 
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
-            allowfullscreen>
-        </iframe>
-    </div>
-</section>
-
-        <section id="competences" class="section">
-            <h2 class="section-title">Compétences</h2>
-            <ul class="skills-list">
-                <li>HTML5 / CSS</li>
-                <li>JavaScript</li>
-                <li>Responsive Design</li>
-            </ul>
-        </section>
-
-        <section id="travail" class="section">
-            <h2 class="section-title">Travail</h2>
-            <div class="project-item">
-                <h3>Projet Menu Gastronomique</h3>
-                <p>Réalisation d'une interface de menu de restaurant avec une structure HTML propre.</p>
+        <section class="section animated" id="featured-skills">
+            <div class="section-heading">
+                <span class="section-eyebrow">Compétences clés</span>
+                <h2 class="section-title">Ce que je maîtrise aujourd’hui</h2>
+                <p class="section-description">Une combinaison de développement web, d’architecture front-end et d’expérience utilisateur pour livrer des projets professionnels et scalables.</p>
+            </div>
+            <div class="grid-3">
+                <article class="card">
+                    <h3 class="card-title">Frontend moderne</h3>
+                    <p class="card-copy">HTML5, CSS3, JavaScript, React, Next.js, animations CSS, design system et composants performants.</p>
+                </article>
+                <article class="card">
+                    <h3 class="card-title">UI / UX premium</h3>
+                    <p class="card-copy">Wireframes, prototypes interactifs, design responsive, micro-interactions et accessibilité WCAG.</p>
+                </article>
+                <article class="card">
+                    <h3 class="card-title">Optimisation & SEO</h3>
+                    <p class="card-copy">Chargement rapide, structure SEO-friendly, meta tags, lazy-loading et bonnes pratiques frontend.</p>
+                </article>
             </div>
         </section>
 
-        <section id="cv" class="section">
-            <h2 class="section-title">Mon CV</h2>
-            <p>Vous pouvez consulter mon parcours professionnel complet ici :</p>
-            <a href="Images/MonCV.pdf" class="btn-cv" target="_blank">Télécharger mon CV (PDF)</a>
+        <section class="section animated" id="featured-projects">
+            <div class="section-heading">
+                <span class="section-eyebrow">Projets récents</span>
+                <h2 class="section-title">Travail livré avec impact</h2>
+                <p class="section-description">Découvrez un aperçu des projets récents, conçus pour améliorer l’engagement, la confiance et l’expérience utilisateur.</p>
+            </div>
+            <div class="projects-grid">
+                <article class="project-card" data-project="project-1" data-details='{"title":"Plateforme e-commerce premium","description":"Refonte complète d’un site e-commerce B2B avec panier optimisé, parcours fluide et responsive mobile-first.","tech":["React","Next.js","Stripe","Tailwind"],"features":["Checkout rapide","Animations d’état","SEO avancé","Tableau de bord analytique"]}' data-category="frontend,uiux">
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" alt="Project illustration" class="project-cover" loading="lazy">
+                    <div class="project-card-content">
+                        <span class="project-tag">E-commerce</span>
+                        <h3 class="card-title">MarketUp</h3>
+                        <p class="card-copy">Un design premium conçu pour une expérience client moderne, fiable et rapide.</p>
+                        <div class="project-actions">
+                            <button class="details-button secondary-button">Voir les détails</button>
+                            <a href="contact.html" class="secondary-button">Demander</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card" data-project="project-2" data-details='{"title":"Application SaaS analytique","description":"Dashboard visuel pour une startup SaaS, avec graphiques interactifs, filtres rapides et rapports exportables.","tech":["Vue","D3.js","Node.js","REST API"],"features":["Tableaux personnalisés","Navigation intelligente","Performance optimisée","Dark mode natif"]}' data-category="backend,uiux">
+                    <img src="https://images.unsplash.com/photo-1556155092-490a1ba16284?auto=format&fit=crop&w=1200&q=80" alt="Project illustration" class="project-cover" loading="lazy">
+                    <div class="project-card-content">
+                        <span class="project-tag">Dashboard</span>
+                        <h3 class="card-title">Insightly</h3>
+                        <p class="card-copy">Interface analytics dédiée aux décideurs qui veulent visualiser leurs données en un geste.</p>
+                        <div class="project-actions">
+                            <button class="details-button secondary-button">Voir les détails</button>
+                            <a href="contact.html" class="secondary-button">Demander</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card" data-project="project-3" data-details='{"title":"Site vitrine brandé","description":"Site institutionnel pour une marque lifestyle, avec storytelling visuel, sections alternées et typographie dynamique.","tech":["HTML","CSS","JavaScript","SEO"],"features":["Responsive avancé","Animations subtiles","UX storytelling","Chargement optimisé"]}' data-category="design,frontend">
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Project illustration" class="project-cover" loading="lazy">
+                    <div class="project-card-content">
+                        <span class="project-tag">Branding</span>
+                        <h3 class="card-title">Aura Studio</h3>
+                        <p class="card-copy">Expérience immersive pensée pour transformer chaque visiteur en client fidèle.</p>
+                        <div class="project-actions">
+                            <button class="details-button secondary-button">Voir les détails</button>
+                            <a href="contact.html" class="secondary-button">Demander</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
         </section>
 
-<section id="contact" class="section">
-    <h2 class="section-title">Contact</h2>
-    <p>Vous avez un projet ou une question ? N'hésitez pas à me contacter.</p>
-    <div class="contact-container">
-        <a href="mailto:binao.fort@icloud.com" class="contact-button">Envoyez-moi un Email</a>
-    </div>
-</section>
+        <section class="section animated" id="services-preview">
+            <div class="section-heading">
+                <span class="section-eyebrow">Services</span>
+                <h2 class="section-title">Des solutions digitales pensées pour votre croissance</h2>
+                <p class="section-description">De l’architecture front-end au design produit, je propose des services complets pour lancer et optimiser votre présence digitale.</p>
+            </div>
+            <div class="grid-3">
+                <article class="card">
+                    <h3 class="card-title">Développement web</h3>
+                    <p class="card-copy">Création de sites vitrines et applications web rapides, modernes et faciles à maintenir.</p>
+                </article>
+                <article class="card">
+                    <h3 class="card-title">UI / UX design</h3>
+                    <p class="card-copy">Design d’interfaces élégantes, prototypes interactifs et parcours utilisateurs sur mesure.</p>
+                </article>
+                <article class="card">
+                    <h3 class="card-title">Support & maintenance</h3>
+                    <p class="card-copy">Assistance continue, mise à jour technique et optimisation du code pour une plateforme durable.</p>
+                </article>
+            </div>
+        </section>
 
-<footer class="portfolio-footer">
-    <div class="footer-content">
-        <p>&copy; 2026 | Réalisé avec passion par <strong>BOE EKRA PACOME KOUAME</strong></p>
-        <p class="footer-sub">Étudiant Développeur Web - Gomycode</p>
+        <section class="section animated" id="contact-preview">
+            <div class="section-heading">
+                <span class="section-eyebrow">Contact</span>
+                <h2 class="section-title">Prêt à lancer votre prochain projet ?</h2>
+                <p class="section-description">Échangeons sur votre vision et définissons ensemble la meilleure stratégie digitale.</p>
+            </div>
+            <div class="card">
+                <div class="contact-details">
+                    <p class="card-copy">Je suis disponible pour les collaborations à distance, l’accompagnement produit et les missions freelance.</p>
+                    <div class="social-links">
+                        <a href="mailto:binao.fort@icloud.com" class="social-link">Email</a>
+                        <a href="https://github.com" class="social-link" target="_blank" rel="noreferrer">GitHub</a>
+                        <a href="https://linkedin.com" class="social-link" target="_blank" rel="noreferrer">LinkedIn</a>
+                    </div>
+                </div>
+                <a href="contact.html" class="cta-button">Me contacter</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <h3>Pacome Kouame</h3>
+                <p>Portfolio premium, navigation fluide, design moderne et performance front-end.</p>
+            </div>
+            <div class="footer-links">
+                <a href="about.html">À propos</a>
+                <a href="projects.html">Projets</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 BOE EKRA PACOME KOUAME.</p>
+                <p>Préparé pour GitHub Pages ou Vercel.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modal-backdrop" class="modal-backdrop"></div>
+    <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" aria-label="Fermer la fenêtre">×</button>
+        <div class="modal-grid">
+            <div class="modal-info">
+                <span class="small-eyebrow">Projet en vedette</span>
+                <h3 id="modal-title" class="modal-title">Titre du projet</h3>
+                <p class="modal-description">Description détaillée du projet sélectionné.</p>
+                <div class="project-meta modal-tags"></div>
+                <ul class="modal-list"></ul>
+            </div>
+            <aside class="modal-panel">
+                <h4>Points forts</h4>
+                <p class="card-copy">Conception responsive, animations premium, structure optimisée et expérience client améliorée.</p>
+            </aside>
+        </div>
     </div>
-</footer>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>

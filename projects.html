@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets | Pacome Kouame</title>
+    <meta name="description" content="Page des projets de Pacome Kouame - liste complète des projets, cartes interactives, technologies et détails premium.">
+    <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page-shell">
+    <a class="sr-only" href="#projects-main">Aller au contenu</a>
+
+    <header class="site-header">
+        <nav class="navbar">
+            <a href="index.html" class="brand">
+                <span class="brand-mark">PK</span>
+                <span class="brand-title">
+                    <strong>Pacome Kouame</strong>
+                    <span>Projets</span>
+                </span>
+            </a>
+            <button id="menu-toggle" class="secondary-button" type="button" aria-label="Ouvrir le menu de navigation">Menu</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="skills.html">Compétences</a></li>
+                <li><a href="projects.html" class="active">Projets</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="resume.html">CV</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="site-actions">
+                <a href="contact.html" class="cta-button">Nouvelle mission</a>
+                <button id="theme-toggle" class="secondary-button" type="button" aria-label="Activer le mode sombre">🌙</button>
+            </div>
+        </nav>
+    </header>
+
+    <main id="projects-main">
+        <section class="hero">
+            <div class="hero-grid">
+                <div class="hero-content animated">
+                    <span class="hero-eyebrow">Projets premium</span>
+                    <h1 class="hero-title">Des expériences web robustes, esthétiques et orientées conversion.</h1>
+                    <p class="hero-copy">Chaque projet est conçu comme un produit à part entière, avec un storytelling clair, une interface moderne et un parcours utilisateur optimisé.</p>
+                </div>
+                <div class="hero-visual animated">
+                    <div class="hero-card">
+                        <h2>Portfolio projet</h2>
+                        <p class="card-copy">Une sélection d’applications web, sites corporates et dashboards interactifs construits pour l’échelle et la performance.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section animated">
+            <div class="section-heading">
+                <span class="section-eyebrow">Filtres</span>
+                <h2 class="section-title">Explorer par catégorie</h2>
+                <p class="section-description">Affinez votre recherche pour découvrir les projets backend, front-end, UI/UX ou branding.</p>
+            </div>
+            <div class="project-filter">
+                <button type="button" class="filter-button active" data-filter="all">Tous</button>
+                <button type="button" class="filter-button" data-filter="frontend">Frontend</button>
+                <button type="button" class="filter-button" data-filter="backend">Backend</button>
+                <button type="button" class="filter-button" data-filter="uiux">UI/UX</button>
+                <button type="button" class="filter-button" data-filter="design">Design</button>
+            </div>
+
+            <div class="projects-grid">
+                <article class="project-card" data-category="frontend,uiux" data-details='{"title":"MarketUp","description":"Marketplace B2B moderne, optimisée pour le mobile et équipée d’un tunnel d’achat fluide.","tech":["React","Next.js","Stripe"],"features":["Navigation rapide","Fiche produit immersive","Paiement sécurisé"]}'>
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1200&q=80" alt="Project MarketUp" class="project-cover" loading="lazy">
+                    <div class="project-card-content">
+                        <span class="project-tag">E-commerce</span>
+                        <h3 class="card-title">MarketUp</h3>
+                        <p class="card-copy">Une plateforme commerciale premium pour un parcours client moderne et engageant.</p>
+                        <div class="project-actions">
+                            <button class="details-button secondary-button">Voir les détails</button>
+                            <a href="contact.html" class="secondary-button">Demander</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card" data-category="backend,uiux" data-details='{"title":"Insightly","description":"Dashboard analytics pour une startup SaaS avec visualisation de données et rapports exportables.","tech":["Vue","D3.js","Node.js"],"features":["Filtres dynamiques","Interface dark mode","Performance rapide"]}'>
+                    <img src="https://images.unsplash.com/photo-1556155092-490a1ba16284?auto=format&fit=crop&w=1200&q=80" alt="Project Insightly" class="project-cover" loading="lazy">
+                    <div class="project-card-content">
+                        <span class="project-tag">Dashboard</span>
+                        <h3 class="card-title">Insightly</h3>
+                        <p class="card-copy">Gestion de données intuitive pour des décisions rapides et précisées.</p>
+                        <div class="project-actions">
+                            <button class="details-button secondary-button">Voir les détails</button>
+                            <a href="contact.html" class="secondary-button">Demander</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card" data-category="design,uiux" data-details='{"title":"Aura Studio","description":"Vitrine créative pour une marque lifestyle avec storytelling visuel et transitions immersives.","tech":["HTML","CSS","JavaScript"],"features":["Animations premium","Responsive design","Branding fort"]}'>
+                    <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1200&q=80" alt="Project Aura Studio" class="project-cover" loading="lazy">
+                    <div class="project-card-content">
+                        <span class="project-tag">Branding</span>
+                        <h3 class="card-title">Aura Studio</h3>
+                        <p class="card-copy">Identité digitale imaginée pour une audience premium et esthétique.</p>
+                        <div class="project-actions">
+                            <button class="details-button secondary-button">Voir les détails</button>
+                            <a href="contact.html" class="secondary-button">Demander</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card" data-category="frontend,design" data-details='{"title":"Pulse Labs","description":"Landing page d’une startup tech, pensée pour convertir, inspirer et renforcer la crédibilité.","tech":["HTML","CSS","GSAP"],"features":["Parallax léger","Typographie dynamique","CTA optimisé"]}'>
+                    <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80" alt="Project Pulse Labs" class="project-cover" loading="lazy">
+                    <div class="project-card-content">
+                        <span class="project-tag">Landing</span>
+                        <h3 class="card-title">Pulse Labs</h3>
+                        <p class="card-copy">Une page d’accueil inspirante et efficace pour une marque tech ambitieuse.</p>
+                        <div class="project-actions">
+                            <button class="details-button secondary-button">Voir les détails</button>
+                            <a href="contact.html" class="secondary-button">Demander</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card" data-category="backend,frontend" data-details='{"title":"Nova CMS","description":"Interface de gestion de contenu fiable et rapide pour des équipes marketing autonomes.","tech":["React","Node.js","MongoDB"],"features":["Tableaux de bord","Gestion multi-rôles","Optimisation API"]}'>
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1200&q=80" alt="Project Nova CMS" class="project-cover" loading="lazy">
+                    <div class="project-card-content">
+                        <span class="project-tag">Application</span>
+                        <h3 class="card-title">Nova CMS</h3>
+                        <p class="card-copy">Un back-office moderne pour publier plus vite et gérer du contenu stratégique.</p>
+                        <div class="project-actions">
+                            <button class="details-button secondary-button">Voir les détails</button>
+                            <a href="contact.html" class="secondary-button">Demander</a>
+                        </div>
+                    </div>
+                </article>
+                <article class="project-card" data-category="uiux,design" data-details='{"title":"Fresco Experience","description":"Prototype UX pour une application de lifestyle, conçu pour maximiser l’engagement et la fidélisation.","tech":["Figma","Prototype","User testing"],"features":["Flows intuitifs","Design system","Animations fluides"]}'>
+                    <img src="https://images.unsplash.com/photo-1545239351-1141bd82e8a6?auto=format&fit=crop&w=1200&q=80" alt="Project Fresco Experience" class="project-cover" loading="lazy">
+                    <div class="project-card-content">
+                        <span class="project-tag">Prototype</span>
+                        <h3 class="card-title">Fresco Experience</h3>
+                        <p class="card-copy">Une interface produit premium pensée pour l’utilisateur final.</p>
+                        <div class="project-actions">
+                            <button class="details-button secondary-button">Voir les détails</button>
+                            <a href="contact.html" class="secondary-button">Demander</a>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <h3>Projets</h3>
+                <p>Des projets concrets qui illustrent une expertise premium en design digital et développement moderne.</p>
+            </div>
+            <div class="footer-links">
+                <a href="skills.html">Compétences</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 BOE EKRA PACOME KOUAME.</p>
+                <p>Architecture pensée pour une évolution facile.</p>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modal-backdrop" class="modal-backdrop"></div>
+    <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <button class="modal-close" aria-label="Fermer la fenêtre">×</button>
+        <div class="modal-grid">
+            <div class="modal-info">
+                <span class="small-eyebrow">Détails du projet</span>
+                <h3 id="modal-title" class="modal-title">Titre du projet</h3>
+                <p class="modal-description">Description détaillée du projet</p>
+                <div class="project-meta modal-tags"></div>
+                <ul class="modal-list"></ul>
+            </div>
+            <aside class="modal-panel">
+                <h4>Livrables</h4>
+                <p class="card-copy">Design moderne, développement optimisé et documentation claire pour une livraison rapide.</p>
+            </aside>
+        </div>
+    </div>
+
+    <script src="assets/js/main.js" defer></script>
+</body>
+</html>
